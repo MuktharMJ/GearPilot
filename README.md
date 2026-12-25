@@ -174,7 +174,7 @@ Scores are displayed on every laptop card and in the detail modal, so users can 
 
 ## 🤝 Contributing
 
-Contributions are welcome! If you'd like to improve GearPilot:
+Contributions are welcome for frontend changes! If you'd like to improve GearPilot:
 
 1. **Fork** the repository
 2. Create a feature branch — `git checkout -b feature/amazing-feature`
